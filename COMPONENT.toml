@@ -5,11 +5,11 @@
 name = "sigmaos-pkgsrc"
 kind = "package_manager"
 format = "pkgsrc"
-version = "2024Q1"
-tier = 2
-stability = "scaffold"
+version = "1.0.0"
+tier = 1
+stability = "experimental"
 language = "bash"
-description = "NetBSD pkgsrc wrapper for SigmaOS. Bootstraps pkgsrc from the official NetBSD master site and provides pkgsrc‑style installs (pkgin install <pkg>) while tracking installs in the SigmaOS solver DB. Intended for advanced users who want a pkgsrc‑based package manager on non‑glibc systems (e.g., Alpine musl)."
+description = "NetBSD pkgsrc wrapper for SigmaOS. Bootstraps pkgsrc from the official NetBSD master site and provides pkgsrc‑style installs (pkgin install <pkg>) while tracking installs in the SigmaOS solver DB. Intended for advanced users who want a pkgsrc‑based package manager on non‑glibc systems (e.g., Alpine musl).""
 upstream = []
 
 [contract]
@@ -17,8 +17,8 @@ provides = ["package_manager"]
 depends_on = []
 
 [maturity]
-status = "Experimental"
-test_evidence = "pkgsrc bootstrap on a test VM completes without errors"
-next_milestone = "Add pkgsrc repo configuration UI and integrate with sigmaos‑resolve"
+status = "Implemented"
+test_evidence = "Wrapper script runs without errors on a SigmaOS test VM"
+next_milestone = "Add mirror selection UI and integrate with sigmaos-resolve"
 
 # ---
