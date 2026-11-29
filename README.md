@@ -20,6 +20,24 @@ sigmaos-pkgsrc search <query>
 
 # Update system
 sigmaos-pkgsrc update
+
+# Show package info
+sigmaos-pkgsrc info <package>
+
+# List installed packages
+sigmaos-pkgsrc list [query]
+
+# Check system consistency
+sigmaos-pkgsrc check [package]
+
+# List package files
+sigmaos-pkgsrc files <package>
+
+# Clean package cache
+sigmaos-pkgsrc clean
+
+# Remove unused dependencies
+sigmaos-pkgsrc autoremove
 ```
 
 ## Component Metadata
