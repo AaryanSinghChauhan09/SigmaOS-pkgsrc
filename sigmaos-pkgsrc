@@ -26,6 +26,10 @@ success() { echo -e "${GREEN}[pkgsrc]${RESET} $*"; }
 warn()    { echo -e "${YELLOW}[pkgsrc]${RESET} $*"; }
 err()     { echo -e "${RED}[pkgsrc]${RESET} $*" >&2; }
 
+case "${1:-help}" in
+  help|--help|-h|"") sed -n '2,20p' "$0"; exit 0 ;;
+esac
+
 if ! command -v pkgin >/dev/null 2>&1; then
   err "pkgin not found. Is this a pkgsrc system?"
   exit 1
