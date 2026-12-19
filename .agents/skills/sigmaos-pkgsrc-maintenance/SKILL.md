@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pkgsrc-maintenance
-description: Maintain SigmaOS-pkgsrc (sigmaos): NetBSD pkgsrc wrapper for SigmaOS. Bootstraps pkgsrc from the official NetBSD master site and provides pkgsrc‑style installs (pkgin install <pkg>) while tracking installs in the SigmaOS solver DB. Intended for advanced users who want a pkgsrc‑based package manager on non‑glibc systems (e.g., Alpine musl).
+description: "Maintain SigmaOS-pkgsrc (sigmaos): NetBSD pkgsrc wrapper for SigmaOS. Bootstraps pkgsrc from the official NetBSD master site and provides pkgsrc‑style installs (pkgin install <pkg>) while tracking installs in the SigmaOS solver DB. Intended for advanced users who want a pkgsrc‑based package manager on non‑glibc systems (e.g., Alpine musl)."
 ---
 
 # SigmaOS-pkgsrc Maintenance & Parity Skill
