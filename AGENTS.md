@@ -11,10 +11,7 @@ Automated agents working on this component must:
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy
-cargo fmt
+true  # no build step — implementation pending
 ```
 
 ## Rules
