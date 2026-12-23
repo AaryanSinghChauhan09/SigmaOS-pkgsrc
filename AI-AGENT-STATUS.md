@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-pkgsrc
 - **Description:** NetBSD pkgsrc wrapper for SigmaOS. Bootstraps pkgsrc from the official NetBSD master site and provides pkgsrc‑style installs (pkgin install <pkg>) while tracking installs in the SigmaOS solver DB. Intended for advanced users who want a pkgsrc‑based package manager on non‑glibc systems (e.g., Alpine musl).
-- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-pkgsrc`
-- **Language:** rust · **Maturity:** Stable
+- **Implementation:** 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-pkgsrc`
+- **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** fix: align COMPONENT.toml version with crate version 0.1.0 (2026-12-22)
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
