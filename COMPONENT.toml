@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-pkgsrc"
+name = "SigmaOS-pkgsrc"
 kind = "package_manager"
 version = "0.1.0"
 format = "pkgsrc"
